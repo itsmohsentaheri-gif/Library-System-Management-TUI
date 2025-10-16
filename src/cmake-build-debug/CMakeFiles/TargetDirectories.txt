@@ -1,0 +1,3 @@
+D:/Programming/Uni cpp/library management/cmake-build-debug/CMakeFiles/library_management.dir
+D:/Programming/Uni cpp/library management/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/Programming/Uni cpp/library management/cmake-build-debug/CMakeFiles/rebuild_cache.dir
